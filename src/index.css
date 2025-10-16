@@ -5,13 +5,23 @@
   box-sizing: border-box;
 }
 
-/* Estilodocumento*/
+:root {
+  --bg: #ffffff;
+  --text: #1b5e20;
+  --surface: #ffffff;
+  --muted: #5a6b5b;
+  --primary: #2e7d32;
+  --primary-700: #1b5e20;
+}
+
+/* Estilo documento */
 html, body {
   height: 100%;
   width: 100%;
-  font-family: "Poppins", sans-serif;
-  background-color: #ffffff; /* fondo claro */
-  color: #1b5e20; /* Verde oscuro */
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color .25s ease, color .25s ease;
 }
 
 /* Asegura que el root se expanda al 100% */
@@ -30,3 +40,6 @@ a {
 a:hover {
   opacity: 0.8;
 }
+
+/* Suavizar transiciones globales */
+button, input, a { transition: color .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease; }
